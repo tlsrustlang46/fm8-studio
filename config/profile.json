@@ -1,0 +1,13 @@
+{
+  "package": "FM8",
+  "version": "v3.2.3",
+  "buildId": "5948e350",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
